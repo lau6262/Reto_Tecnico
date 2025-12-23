@@ -1,0 +1,31 @@
+{
+  "name": "sqa-jqueryui-test",
+  "version": "1.0.0",
+  "description": "Automatización de pruebas para datepicker jQuery UI usando Playwright, TypeScript y patrón Screenplay",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "install:browsers": "playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "screenplay",
+    "datepicker",
+    "jquery-ui",
+    "automation",
+    "sqa"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
